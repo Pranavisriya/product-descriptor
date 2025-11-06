@@ -14,7 +14,7 @@ An agent that parses product descriptions and returns the key details in clean J
 1. Clone the repository:
 ```bash
 git clone https://github.com/Pranavisriya/product-descriptor.git
-cd sales-agent
+cd product-descriptor
 ```
 
 2. Create a virtual python environment in this repo
@@ -65,4 +65,5 @@ This project is licensed under the terms included in the LICENSE file.
 ## Author
 
 Pranavi Sriya (pranavisriyavajha9@gmail.com)
+
 
